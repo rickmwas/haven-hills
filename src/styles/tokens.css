@@ -1,0 +1,78 @@
+/* ==========================================================================
+   Haven & Hill Realty — Canonical Design Tokens
+   Single source of truth for color, typography, spacing, layout, motion,
+   and elevation across CSS, Tailwind, and React components.
+   ========================================================================== */
+
+:root {
+  /* 1. Brand & Surface Colors */
+  --hh-forest: #202A25;
+  --hh-forest-deep: #151C18;
+  --hh-forest-soft: #2D3B34;
+  --hh-ivory: #F4F0E8;
+  --hh-ivory-warm: #EBE5D8;
+  --hh-sand: #B69A72;
+  --hh-sand-dark: #8C724E;
+  --hh-sand-light: #D5C2A5;
+  --hh-white: #FFFFFF;
+
+  /* 2. Semantic Text & Border Tokens (WCAG 2.2 AA verified pairings) */
+  --hh-text-primary: #202A25;
+  --hh-text-secondary: #4A544E;
+  --hh-text-muted: #66706A;
+  --hh-text-on-dark: #F4F0E8;
+  --hh-text-on-dark-muted: #C2BCB0;
+  --hh-border-subtle: rgba(32, 42, 37, 0.12);
+  --hh-border-strong: rgba(32, 42, 37, 0.28);
+  --hh-border-on-dark: rgba(244, 240, 232, 0.18);
+
+  /* 3. Status Tokens */
+  --hh-status-available: #264B37;
+  --hh-status-offer: #8C6526;
+  --hh-status-sold: #5A5F5C;
+  --hh-status-error: #9B2C2C;
+
+  /* 4. Typography */
+  --hh-font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --hh-font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Fluid Type Scale */
+  --hh-text-xs: 0.75rem;      /* 12px - micro metadata */
+  --hh-text-sm: 0.875rem;     /* 14px - labels, captions */
+  --hh-text-base: 1rem;       /* 16px - body copy */
+  --hh-text-lg: 1.125rem;     /* 18px - lead copy */
+  --hh-text-xl: 1.375rem;     /* 22px - card titles */
+  --hh-text-2xl: 1.75rem;     /* 28px - subheadings */
+  --hh-text-3xl: clamp(2rem, 3vw, 2.75rem);      /* 32-44px - section titles */
+  --hh-text-4xl: clamp(2.5rem, 4.5vw, 4rem);     /* 40-64px - editorial hero */
+
+  /* 5. Layout & Spacing */
+  --hh-container-max: 1360px;
+  --hh-container-narrow: 920px;
+  --hh-gutter-mobile: 20px;
+  --hh-gutter-desktop: 48px;
+  --hh-section-py: clamp(64px, 8vw, 120px);
+
+  /* 6. Radii (Architectural restraint: sharp to 2px-4px, never pill-heavy) */
+  --hh-radius-none: 0px;
+  --hh-radius-sm: 2px;
+  --hh-radius-md: 4px;
+
+  /* 7. Image Aspect Ratios */
+  --hh-ratio-hero: 16 / 9;
+  --hh-ratio-landscape: 3 / 2;
+  --hh-ratio-editorial: 4 / 3;
+  --hh-ratio-portrait: 4 / 5;
+
+  /* 8. Motion & Z-Index */
+  --hh-ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --hh-duration-fast: 180ms;
+  --hh-duration-base: 320ms;
+  --hh-duration-slow: 600ms;
+
+  --hh-z-base: 1;
+  --hh-z-sticky: 20;
+  --hh-z-header: 40;
+  --hh-z-drawer: 60;
+  --hh-z-modal: 80;
+}

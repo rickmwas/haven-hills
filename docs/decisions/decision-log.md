@@ -1,0 +1,12 @@
+# Haven & Hill Realty — Decision Log
+
+All architectural, brand, and UX decisions are recorded here. Future agents must not silently reverse `Approved` or `Proposed (Awaiting Client Sign-Off)` decisions without explicit client direction.
+
+| ID | Date | Decision | Status | Rationale |
+|---|---|---|---|---|
+| **DEC-001** | 2026-11-27 | **Brand Palette & Accessible Refinements:** Retain Forest Green (`#202A25`), Warm Ivory (`#F4F0E8`), Muted Sand Gold (`#B69A72`), and Pure White (`#FFFFFF`). Add Deep Bronze (`#7D633F`) for accessible gold accents on light surfaces, and restrict `#B69A72` text to dark `#202A25` surfaces or 1px rules. | Approved | WCAG 2.2 AA audit showed `#B69A72` on `#F4F0E8` is 2.35:1 (fails AA), whereas `#7D633F` achieves 4.96:1 while preserving exact brand warmth. |
+| **DEC-002** | 2026-11-27 | **Typography Pairing:** Retain `Cormorant Garamond` (display/headings `>= 22px`) + `DM Sans` (body, UI, `tabular-nums` KES pricing). | Approved | Delivers architectural editorial authority with crisp financial/spec legibility. Enforces `>= 22px` floor on Cormorant Garamond to protect hairline strokes. |
+| **DEC-003** | 2026-11-27 | **Strategic Design Direction:** Adopt **HybridCraft Synthesis ("Editorial Private Realty")** — Direction B (Contemporary Private Realty) core usability/conversion + Direction A (Architectural Editorial) flagship storytelling. | Approved | Balances Nairobi/diaspora buyer trust and fast property discovery with museum-grade architectural presentation. |
+| **DEC-004** | 2026-11-27 | **Canonical Logo System:** Convert supplied `haven_hill_logo.png` into a unified SVG family (`logo-primary.svg`, `logo-light.svg`, `logo-stacked.svg`, `logo-mark.svg`, `favicon.svg`) in `public/brand/logo/`. | Approved | Eliminates blurry scaling and ensures identical geometry across dark/light headers and footers. |
+| **DEC-005** | 2026-11-27 | **Technical Stack:** Next.js (App Router) + TypeScript + Tailwind CSS (mapped to `src/styles/tokens.css`) + GSAP (`useGSAP` + `matchMedia`) + Supabase (Phase 7+). | Approved | Matches client brief Section 04, enables SSR/SEO URL-persisted property search, and supports clean progressive enhancement. |
+| **DEC-006** | 2026-11-27 | **Prototype Asset Quarantine:** Flag `property_01`–`08`, `cover_hero.png`, `management_team_concept.png`, and supplied team sheets (note third-party `"XIMA REAL ESTATE"` wall sign in Grace Njeri's image) as `concept-prototype` only. | Mandatory | Prevents false representation of unverified properties or third-party branding prior to public launch. |
