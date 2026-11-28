@@ -6,7 +6,7 @@ export const NEIGHBORHOODS: Neighborhood[] = [
     name: "Westlands",
     county: "Nairobi",
     character: "Cosmopolitan Urban & Commercial Core",
-    coverImage: "/brand/photography/properties/property_01_meridian.png",
+    coverImage: "/brand/photography/locations/enclave_westlands.jpg",
     overview:
       "One of Nairobi's most connected residential and corporate hubs, balancing modern high-rise apartments with multinational offices, dining, and expressway access.",
     highlights: [
@@ -36,7 +36,7 @@ export const NEIGHBORHOODS: Neighborhood[] = [
     name: "Kilimani",
     county: "Nairobi",
     character: "Established Mixed-Use Neighbourhood",
-    coverImage: "/brand/photography/properties/property_03.png",
+    coverImage: "/brand/photography/curated/apartment_01.jpg",
     overview:
       "A vibrant residential district popular with professionals and buy-to-let investors for its proximity to CBD, Upper Hill, and Westlands.",
     highlights: [
@@ -51,7 +51,7 @@ export const NEIGHBORHOODS: Neighborhood[] = [
     name: "Runda",
     county: "Nairobi",
     character: "Diplomatic Enclave & Gated Townhouses",
-    coverImage: "/brand/photography/properties/property_04.png",
+    coverImage: "/brand/photography/locations/enclave_runda.jpg",
     overview:
       "Northern Nairobi's premier diplomatic and executive address, prized for quiet tree-lined avenues, security, and proximity to UN/Gigiri.",
     highlights: [
@@ -66,7 +66,7 @@ export const NEIGHBORHOODS: Neighborhood[] = [
     name: "Upper Hill",
     county: "Nairobi",
     character: "Financial & Corporate District",
-    coverImage: "/brand/photography/properties/property_06.png",
+    coverImage: "/brand/photography/curated/office_01.jpg",
     overview:
       "Nairobi's dedicated commercial skyline housing banks, insurers, law firms, and embassies in modern office towers.",
     highlights: [
@@ -81,7 +81,7 @@ export const NEIGHBORHOODS: Neighborhood[] = [
     name: "Syokimau & Kikuyu",
     county: "Machakos / Kiambu",
     character: "Space-Focused Growth Corridors",
-    coverImage: "/brand/photography/properties/property_07.png",
+    coverImage: "/brand/photography/curated/land_01.jpg",
     overview:
       "Emerging metropolitan corridors offering larger family maisonettes and serviced ¼-acre residential plots at accessible entry points.",
     highlights: [

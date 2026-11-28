@@ -24,6 +24,14 @@ export default function ContactPage() {
             responds within one business day.
           </p>
 
+          <div className="aspect-[16/9] overflow-hidden bg-[#EAE4D7] border border-[rgba(32,42,37,0.12)]">
+            <img
+              src="/brand/photography/curated/living_08.jpg"
+              alt="Haven & Hill Realty consultation lounge atmosphere"
+              className="h-full w-full object-cover"
+            />
+          </div>
+
           <div className="bg-white border border-[rgba(32,42,37,0.12)] p-7 space-y-4 text-[15px]">
             <div className="flex items-start gap-3">
               <MapPin className="w-5 h-5 text-[#7D633F] shrink-0 mt-0.5" aria-hidden="true" />

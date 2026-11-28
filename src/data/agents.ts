@@ -47,6 +47,7 @@ export const AGENTS: Agent[] = [
     slug: "grace-njeri",
     name: "Grace Njeri",
     initials: "GN",
+    portraitUrl: "/brand/photography/people/agent_grace_njeri.jpg",
     role: "Leasing & Rentals Manager",
     specialty: "Residential Lettings & Landlord Management",
     bio: "Oversees Nairobi's furnished and unfurnished rental portfolio, tenant vetting, lease clarity, and ongoing landlord reporting.",

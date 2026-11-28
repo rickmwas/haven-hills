@@ -26,6 +26,14 @@ export default function PropertyManagementPage() {
             </p>
           </div>
 
+          <div className="aspect-[16/9] overflow-hidden bg-[#EAE4D7] border border-[rgba(32,42,37,0.12)]">
+            <img
+              src="/brand/photography/curated/villa_06.jpg"
+              alt="Well-maintained residential compound under structured management"
+              className="h-full w-full object-cover"
+            />
+          </div>
+
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             {[
               {

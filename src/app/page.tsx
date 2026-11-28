@@ -124,6 +124,70 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* 2B. Architectural Photo Essay — Light, Materiality & Space */}
+      <section className="bg-white py-16 lg:py-20 border-b border-[rgba(32,42,37,0.12)]">
+        <div className="max-w-[1360px] mx-auto px-5 lg:px-12">
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+            <div>
+              <p className="text-[12px] font-semibold uppercase tracking-[0.12em] text-[#7D633F] mb-2">
+                Architectural Monograph
+              </p>
+              <h2 className="font-display text-[32px] lg:text-[40px] leading-[1.1] text-[#202A25]">
+                Proportion, daylight, and enduring materials.
+              </h2>
+            </div>
+            <p className="text-[14px] text-[#4A544E] max-w-[42ch]">
+              We curate homes and workspaces defined by honest spatial flow,
+              natural light, and long-term liveability.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-12 gap-6">
+            <EditorialReveal variant="curtain" className="md:col-span-6">
+              <div className="aspect-[16/10] overflow-hidden bg-[#EAE4D7] border border-[rgba(32,42,37,0.12)]">
+                <img
+                  src="/brand/photography/curated/living_07.jpg"
+                  alt="Natural light and open-plan architectural living room"
+                  loading="lazy"
+                  className="h-full w-full object-cover transition-transform duration-700 hover:scale-[1.03]"
+                />
+              </div>
+              <p className="text-[12px] uppercase tracking-[0.1em] text-[#66706A] mt-2.5">
+                01 / Generous Reception &amp; Daylight Orientation
+              </p>
+            </EditorialReveal>
+
+            <EditorialReveal variant="curtain" delay={0.08} className="md:col-span-3">
+              <div className="aspect-[4/5] overflow-hidden bg-[#EAE4D7] border border-[rgba(32,42,37,0.12)]">
+                <img
+                  src="/brand/photography/curated/kitchen_02.jpg"
+                  alt="Warm architectural dining and entertaining interior"
+                  loading="lazy"
+                  className="h-full w-full object-cover transition-transform duration-700 hover:scale-[1.03]"
+                />
+              </div>
+              <p className="text-[12px] uppercase tracking-[0.1em] text-[#66706A] mt-2.5">
+                02 / Gathering &amp; Dining Craft
+              </p>
+            </EditorialReveal>
+
+            <EditorialReveal variant="curtain" delay={0.14} className="md:col-span-3">
+              <div className="aspect-[4/5] overflow-hidden bg-[#EAE4D7] border border-[rgba(32,42,37,0.12)]">
+                <img
+                  src="/brand/photography/curated/villa_03.jpg"
+                  alt="Private garden villa and pool terrace"
+                  loading="lazy"
+                  className="h-full w-full object-cover transition-transform duration-700 hover:scale-[1.03]"
+                />
+              </div>
+              <p className="text-[12px] uppercase tracking-[0.1em] text-[#66706A] mt-2.5">
+                03 / Private Outdoor Sanctuary
+              </p>
+            </EditorialReveal>
+          </div>
+        </div>
+      </section>
+
       {/* 3. Nairobi Enclaves & Advisory Discipline (#FFFFFF Pure White) */}
       <section className="bg-white py-16 lg:py-24 border-b border-[rgba(32,42,37,0.12)]">
         <div className="max-w-[1360px] mx-auto px-5 lg:px-12 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">

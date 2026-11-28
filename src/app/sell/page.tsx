@@ -23,6 +23,14 @@ export default function SellPage() {
             prospective buyers or tenants before scheduling viewings.
           </p>
 
+          <div className="aspect-[16/9] overflow-hidden bg-[#EAE4D7] border border-[rgba(32,42,37,0.12)]">
+            <img
+              src="/brand/photography/curated/living_02.jpg"
+              alt="Well-staged residential interior prepared for private viewings"
+              className="h-full w-full object-cover"
+            />
+          </div>
+
           <div className="space-y-4 pt-4">
             {[
               {
