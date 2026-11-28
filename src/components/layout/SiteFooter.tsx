@@ -42,6 +42,8 @@ export function SiteFooter() {
             <ul className="space-y-2 text-[14px] text-[#E4DEC9]">
               <li><Link href="/property-management" className="hover:text-white">Property Management</Link></li>
               <li><Link href="/sell" className="hover:text-white">Sell or Lease With Us</Link></li>
+              <li><Link href="/private-office" className="hover:text-white">Private Office</Link></li>
+              <li><Link href="/journal" className="hover:text-white">The Journal</Link></li>
               <li><Link href="/agents" className="hover:text-white">Our Advisors</Link></li>
               <li><Link href="/about" className="hover:text-white">About Haven &amp; Hill</Link></li>
               <li><Link href="/contact" className="hover:text-white">Contact</Link></li>

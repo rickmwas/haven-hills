@@ -2,9 +2,12 @@ import Link from "next/link";
 import { ArrowRight, ArrowUpRight, Check, ShieldCheck } from "lucide-react";
 import { PROPERTIES } from "@/data/properties";
 import { NEIGHBORHOODS } from "@/data/neighborhoods";
+import { JOURNAL_ARTICLES } from "@/data/journal";
 import { PropertyCard } from "@/components/ui/PropertyCard";
 import { EditorialReveal, ParallaxBackdrop } from "@/components/motion/EditorialReveal";
 import { HomeQuickSearch } from "@/components/discovery/HomeQuickSearch";
+import { MonographIndex } from "@/components/editorial/MonographIndex";
+import { NairobiSpatialMap } from "@/components/map/NairobiSpatialMap";
 
 export default function HomePage() {
   const leadProperty = PROPERTIES.find((p) => p.reference === "HH-002")!;
@@ -31,7 +34,7 @@ export default function HomePage() {
           />
         </div>
 
-        <div className="relative max-w-[1360px] mx-auto px-5 lg:px-12 py-20 lg:py-28">
+        <div className="relative max-w-[1360px] mx-auto px-5 lg:px-12 pt-36 pb-20 lg:pt-44 lg:pb-28">
           <p className="text-[12px] font-medium uppercase tracking-[0.14em] text-[#B69A72] mb-4">
             Nairobi Metropolitan · Residential, Commercial &amp; Land
           </p>
@@ -188,6 +191,9 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* 2C. Monograph Hover-Reveal Portfolio Index */}
+      <MonographIndex />
+
       {/* 3. Nairobi Enclaves & Advisory Discipline (#FFFFFF Pure White) */}
       <section className="bg-white py-16 lg:py-24 border-b border-[rgba(32,42,37,0.12)]">
         <div className="max-w-[1360px] mx-auto px-5 lg:px-12 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
@@ -264,7 +270,61 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 4. Dark Forest Chapter — Owners, Landlords & Commercial (#202A25) */}
+      {/* 4. Interactive Nairobi Spatial Map & Journal Monographs */}
+      <section className="bg-[#F4F0E8] py-16 lg:py-24 border-b border-[rgba(32,42,37,0.12)]">
+        <div className="max-w-[1360px] mx-auto px-5 lg:px-12 space-y-16">
+          <NairobiSpatialMap />
+
+          <div>
+            <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+              <div>
+                <p className="text-[12px] font-semibold uppercase tracking-[0.12em] text-[#7D633F] mb-2">
+                  Market Intelligence
+                </p>
+                <h2 className="font-display text-[34px] lg:text-[42px] leading-[1.1] text-[#202A25]">
+                  From The Journal
+                </h2>
+              </div>
+              <Link
+                href="/journal"
+                className="inline-flex items-center gap-2 text-[14px] font-medium text-[#202A25] border-b border-[#202A25] pb-1 hover:text-[#7D633F] hover:border-[#7D633F] self-start md:self-auto"
+              >
+                All monographs
+                <ArrowRight className="w-4 h-4" aria-hidden="true" />
+              </Link>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+              {JOURNAL_ARTICLES.map((article) => (
+                <Link
+                  key={article.slug}
+                  href={`/journal/${article.slug}`}
+                  className="group bg-white border border-[rgba(32,42,37,0.12)] flex flex-col justify-between hover:border-[#202A25] transition-colors"
+                >
+                  <div className="aspect-[16/10] overflow-hidden bg-[#EAE4D7]">
+                    <img
+                      src={article.coverImage}
+                      alt={article.coverAlt}
+                      loading="lazy"
+                      className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
+                    />
+                  </div>
+                  <div className="p-6 space-y-2">
+                    <span className="text-[11px] uppercase tracking-[0.12em] text-[#7D633F] font-semibold">
+                      {article.category} · {article.readTime}
+                    </span>
+                    <h3 className="font-display text-[23px] leading-snug text-[#202A25] group-hover:text-[#7D633F] transition-colors">
+                      {article.title}
+                    </h3>
+                  </div>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 5. Dark Forest Chapter — Owners, Landlords & Commercial (#202A25) */}
       <section className="bg-[#202A25] text-[#F4F0E8] py-16 lg:py-24">
         <div className="max-w-[1360px] mx-auto px-5 lg:px-12 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           <div className="lg:col-span-7 space-y-5">

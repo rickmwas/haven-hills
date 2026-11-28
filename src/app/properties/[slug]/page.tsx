@@ -8,6 +8,7 @@ import { InquiryForm } from "@/components/forms/InquiryForm";
 import { PropertyCard } from "@/components/ui/PropertyCard";
 import { PropertyPriceLine } from "@/components/property/PropertyPriceLine";
 import { AcquisitionCalculator } from "@/components/property/AcquisitionCalculator";
+import { SpatialWalkthrough } from "@/components/property/SpatialWalkthrough";
 import { ArrowLeft, Check, MapPin, MessageCircle, Phone, ShieldCheck } from "lucide-react";
 
 export function generateStaticParams() {
@@ -156,6 +157,12 @@ export default async function PropertyDetailPage({
                 </p>
               </div>
             </div>
+
+            <SpatialWalkthrough
+              title={property.title}
+              category={property.category}
+              gallery={property.gallery}
+            />
 
             <AcquisitionCalculator
               priceKes={property.priceKes}

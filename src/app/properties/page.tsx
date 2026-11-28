@@ -1,6 +1,7 @@
 import { Suspense } from "react";
 import type { Metadata } from "next";
 import { PropertyDiscoveryClient } from "@/components/discovery/PropertyDiscoveryClient";
+import { NairobiSpatialMap } from "@/components/map/NairobiSpatialMap";
 
 export const metadata: Metadata = {
   title: "Properties",
@@ -25,6 +26,10 @@ export default function PropertiesPage() {
             client review.
           </p>
         </header>
+
+        <div className="mb-12">
+          <NairobiSpatialMap />
+        </div>
 
         <Suspense fallback={<div className="py-12 text-[#4A544E]">Loading portfolio...</div>}>
           <PropertyDiscoveryClient />
